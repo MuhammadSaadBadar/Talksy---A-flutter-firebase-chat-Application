@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "384681304392",
+    "project_id": "chatapp-c1d10",
+    "storage_bucket": "chatapp-c1d10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384681304392:android:1a9d70d4b9aaf1ba5f137d",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByCBNYwSmigxhMDXSF2oUJlaw6WdSeV08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384681304392:android:0e3ed95bd0a0cee55f137d",
+        "android_client_info": {
+          "package_name": "com.talksy.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByCBNYwSmigxhMDXSF2oUJlaw6WdSeV08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
